@@ -136,7 +136,8 @@ ALPHA_PROJECT/
 │   ├── 01 Inicio/
 │   ├── 02 Planificación/
 │   ├── 03 Implementación/    Documentos de sprint, guías técnicas y evidencias
-│   └── 04 Diseño/
+│   ├── 04 Cierre/            Reportes de evaluación final y cierre del proyecto
+│   └── 05 Video proyecto/    Video final: elevator pitch y demostración funcional
 ├── development/              Planificación, seguimiento, tareas, plantillas y accesos a las guías trasladadas
 ├── ecologistica-ui/          Paquete de diseño (design system y pantallas de referencia)
 ├── scripts/                  Utilidades de base de datos y arranque del backend
@@ -371,8 +372,21 @@ Evidencias de Jira: [evidencias-jira/](docs/02%20Planificaci%C3%B3n/evidencias-j
 
 | Documento | Descripción |
 |-----------|-------------|
-| [Dashboard del día](docs/04%20Dise%C3%B1o/Dashboard%20del%20dia.dc.html) | Referencia de diseño del dashboard operativo. |
+| [Dashboard del día](docs/03%20Implementaci%C3%B3n/Dise%C3%B1o%20de%20interfaz/Dashboard%20del%20dia.dc.html) | Referencia de diseño del dashboard operativo. |
 | [Paquete de diseño ecologistica-ui](ecologistica-ui/LEEME.md) | Sistema de diseño, guía visual y pantallas de referencia. |
+
+### Fase 05 — Cierre
+
+| Documento | Descripción |
+|-----------|-------------|
+| [Reporte de Estado](docs/04%20Cierre/01%20Reporte%20de%20Estado%20V_1_0_0.md) | Documento 01 de cierre. |
+| [Reporte de Variación](docs/04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md) | Documento 02 de cierre. |
+| [Reporte de Análisis de Valor Ganado - EVM](docs/04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) | Documento 03 de cierre. |
+| [Tableros de Control - Híbridos](docs/04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md) | Documento 04 de cierre. |
+| [Radiadores de Información](docs/04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md) | Documento 05 de cierre. |
+| [Reporte Final del Proyecto](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md) | Documento 06 de cierre. |
+| [Reporte Final de Lecciones Aprendidas](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md) | Documento 07 de cierre. |
+| [Video del proyecto](docs/05%20Video%20proyecto/README.md) | Elevator pitch y demostración funcional. |
 
 ### Código y configuración
 
