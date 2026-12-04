@@ -5,8 +5,7 @@ const path = require('node:path')
 const vm = require('node:vm')
 const { JSDOM, VirtualConsole } = require('jsdom')
 
-const docs = path.resolve(__dirname, '../../../docs')
-const folder = path.join(docs, fs.readdirSync(docs).find(name => name.startsWith('04 ')))
+const folder = path.resolve(__dirname, '../../../docs/03 Implementación/Diseño de interfaz')
 
 async function preview() {
   const dom = new JSDOM(fs.readFileSync(path.join(folder, 'Dashboard del dia.dc.html'), 'utf8'), {
