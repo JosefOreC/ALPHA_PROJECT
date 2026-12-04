@@ -387,7 +387,7 @@ Evidencias de Jira: [evidencias-jira/](docs/02%20Planificaci%C3%B3n/evidencias-j
 | [Radiadores de Información](docs/04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md) | Documento 05 de cierre. |
 | [Reporte Final del Proyecto](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md) | Documento 06 de cierre. |
 | [Reporte Final de Lecciones Aprendidas](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md) | Documento 07 de cierre. |
-| [Video del proyecto](docs/05%20Video%20proyecto/README.md) | Elevator pitch y demostración funcional. |
+| [Video del proyecto (MP4)](docs/05%20Video%20proyecto/Video_proyecto.mp4) | Presentación breve y demostración funcional. [Información del video](docs/05%20Video%20proyecto/README.md). |
 
 ### Código y configuración
 
