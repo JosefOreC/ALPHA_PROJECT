@@ -7,6 +7,7 @@ Sprint 1: planificación e incremento inicial. Sprint 2: integración, interfaz,
 - [Sprint 3](Sprint%2003/README.md)
 - [Sprint 4: optimización técnica, revisión y auditoría](Sprint%204/README.md)
 - [Reducción del impacto ambiental](reduccion%20del%20impacto%20ambiental/README.md)
+- [Diseño de interfaz: dashboard del día](Dise%C3%B1o%20de%20interfaz/Dashboard%20del%20dia.dc.html)
 - [Guías técnicas](Gu%C3%ADas%20t%C3%A9cnicas/README.md)
 - [Verificación documental y mapa de movimientos](Verificaci%C3%B3n%20documental.md)
 
