@@ -2,6 +2,6 @@
 
 # 05 Video proyecto
 
-[Ver o descargar el video final del proyecto (MP4)](Video_proyecto.mp4).
+[Descargar el video original (MP4)](Video_proyecto.mp4?raw=true).
 
 El video dura aproximadamente cinco minutos e incluye una presentación breve del proyecto y una demostración funcional.
