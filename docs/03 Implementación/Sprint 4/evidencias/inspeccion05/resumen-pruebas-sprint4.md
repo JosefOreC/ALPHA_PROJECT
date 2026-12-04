@@ -12,7 +12,7 @@ El equipo usó las cuentas de Planificación y Conductor previstas para la prueb
 |---|---|---|
 | Registrar dos pedidos de prueba (`Cliente Prueba S4-01`, San Juan de Lurigancho, y `Cliente Prueba S4-02`, El Agustino) | Correcto. La app mostró «Pedido guardado correctamente.» | — |
 | Almacén | Ya existía el «Almacén de demostración de Lima Este»; no hizo falta agregar otro | — |
-| Planificación → Generar rutas (prioridad «Menos CO₂») | Una ruta con los **dos pedidos asignados al mismo conductor y vehículo**: 12,6 km, 1,92 kg de CO₂ estimado (−36,8 % frente a la ruta sin optimizar), 100 % dentro de ventana, calculada en 2,14 s | [Ver captura](pruebas-app/01-propuesta-dos-pedidos-mismo-conductor.png) |
+| Planificación → Generar rutas (prioridad «Menos CO₂») | Una ruta con los **dos pedidos asignados al mismo conductor y vehículo**. La propuesta mostró 12,6 km, 1,92 kg en el indicador de CO₂ (−36,8 % frente a la ruta sin optimizar) y 100 % en ventana. El cálculo tomó 2,14 s. | [Ver captura](pruebas-app/01-propuesta-dos-pedidos-mismo-conductor.png) |
 | Aprobar y guardar rutas | Correcto. Estado «Rutas guardadas» | — |
 | Conductor → Mi ruta | Muestra 0/2 entregas y las dos paradas en orden | [Ver captura](pruebas-app/02-conductor-mi-ruta-0-de-2.png) |
 | Conductor → abrir la parada 1 | **«Confirmar entrega» aparece deshabilitado** mientras el pedido está Pendiente | [Ver captura](pruebas-app/03-conductor-confirmar-deshabilitado-pendiente.png) |
@@ -20,6 +20,8 @@ El equipo usó las cuentas de Planificación y Conductor previstas para la prueb
 | Conductor → «Confirmar entrega» y confirmar en el diálogo | Correcto. La app mostró «Entrega confirmada · 09:15 · hora de Lima» y el pedido pasó a Entregado | [Confirmación habilitada](pruebas-app/05-conductor-pedido-en-camino-confirmar-habilitado.png) · [Entrega confirmada](pruebas-app/06-conductor-entrega-confirmada.png) |
 | Conductor → volver a Mi ruta | El avance muestra **1/2** y la parada 1 figura «entregado» | [Ver captura](pruebas-app/08-conductor-mi-ruta-1-de-2.png) |
 | Planificación → Pedidos | El pedido figura **Entregado**, con la hora de confirmación registrada, y el contador de entregados subió de 2 a 3 | [Ver captura](pruebas-app/07-planificacion-estado-entregado.png) |
+
+La confirmación se registró a las 09:15, antes de la ventana de S4-02 (10:00 a 21:00). El 100 % en ventana de la propuesta mide el plan de ruta. La prueba de entrega verifica el cambio de estado y la hora registrada.
 
 ### Observaciones y pasos que no salieron como se esperaba
 
@@ -70,6 +72,6 @@ Observaciones:
 
 ## 5. Cierre de la verificación
 
-La última serie cumplió el objetivo en cinco de cinco consultas autenticadas. Las series previas registraron demoras intermitentes y permanecen disponibles junto al diagnóstico.
+La serie de diagnóstico cumplió el objetivo en cinco de cinco consultas autenticadas. Las dos series posteriores al despliegue optimizado registraron cuatro y tres respuestas bajo el umbral, respectivamente. Conservamos los cuatro registros para comparar el comportamiento de Pedidos.
 
 [← Volver al índice del Sprint 4](../../README.md)

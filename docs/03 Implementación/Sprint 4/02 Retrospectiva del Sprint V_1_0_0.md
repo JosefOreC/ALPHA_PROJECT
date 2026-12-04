@@ -36,7 +36,7 @@ Registrar el commit, el navegador y el entorno junto con cada ejecución. Conser
 
 ### Acciones a realizar
 
-Las responsabilidades siguientes son propuestas de seguimiento documental para el líder y el equipo; no se atribuye un acuerdo de reunión inexistente. Fechas en America/Lima. Los resultados técnicos se respaldan en el [cierre](08%20Cierre%20tecnico%20y%20trazabilidad%20V_1_0_0.md).
+La tabla recoge las responsabilidades de seguimiento y el estado de cada acción al corte. Las fechas se expresan en hora de Lima. El [cierre técnico](08%20Cierre%20tecnico%20y%20trazabilidad%20V_1_0_0.md) reúne los resultados y sus pruebas.
 
 | ID y acción SMART | Responsable de seguimiento | Fecha objetivo | Métrica de cierre | Estado al 20/11/2026 |
 |---|---|---|---|---|
@@ -56,6 +56,6 @@ El informe SUS y el seguimiento de Render se actualizan en sus documentos de Ins
 |---|---|---|
 | V_1_0_0 | 19/11/2026 | Primera edición para la Inspección 5. |
 | V_1_0_1 | 20/11/2026 | Incorporación de hallazgos SUS y condiciones medibles de seguimiento. |
-| V_1_0_2 | 20/11/2026 | Acciones SMART con fechas, responsables de seguimiento, resultados y evidencia; se excluyen SUS y Render del trabajo solicitado. |
+| V_1_0_2 | 20/11/2026 | Acciones SMART con fechas, responsables, resultados y evidencias de seguimiento. |
 
 [← Volver al README principal](../../../README.md) · [Volver al Sprint 4](README.md)

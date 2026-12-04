@@ -187,15 +187,14 @@ El esquema de pruebas incluye PostGIS, reportes, zonas restringidas y tramos. Lo
 
 | ID | Atributo | Umbral |
 |----|----------|--------|
-| RNF-01 | Generación de rutas (P95) | ≤ 45 segundos para 150 pedidos / 15 vehículos |
-| RNF-02 | Reoptimización dinámica | ≤ 30 segundos ante cambios de tráfico |
-| RNF-03 | Seguridad | 0 % vulnerabilidades críticas OWASP Top 10 |
-| RNF-04 | Reoptimización dinámica | ≤ 30 segundos desde detección del evento |
-| RNF-05 | Accesibilidad | WCAG 2.1 nivel AA |
-| RNF-06 | Escalabilidad | Hasta 1,000 pedidos diarios / 50 vehículos sin rediseño |
-| RNF-07 | Disponibilidad | ≥ 99.5 % en horario operativo (05:00 – 22:00, UTC-5) |
+| RNF-001 | Generación de rutas (P95) | ≤ 45 segundos para 150 pedidos y 15 vehículos |
+| RNF-002 | Seguridad | 0 % de vulnerabilidades críticas OWASP Top 10 ejecutables |
+| RNF-003 | Disponibilidad | ≥ 99,5 % anual en horario operativo (05:00–22:00, UTC−5) |
+| RNF-004 | Reoptimización dinámica | ≤ 30 segundos desde la detección del evento |
+| RNF-005 | Usabilidad y accesibilidad | WCAG 2.1 nivel AA |
+| RNF-006 | Escalabilidad | Hasta 1.000 pedidos diarios y 50 vehículos activos |
 
-La especificación vigente de estos requisitos está en [07. Requisitos no funcionales](docs/01%20Inicio/07.%20Requisitos%20no%20funcionales%20V_1_0_0.md).
+La tabla usa los identificadores de la [especificación vigente de requisitos no funcionales](docs/01%20Inicio/07.%20Requisitos%20no%20funcionales%20V_1_0_0.md). El [acta de constitución](docs/01%20Inicio/02.%20Acta%20de%20constituci%C3%B3n%20V_1_0_0.md) conserva los identificadores de alto nivel del inicio del proyecto.
 
 ---
 
@@ -376,6 +375,8 @@ Evidencias de Jira: [evidencias-jira/](docs/02%20Planificaci%C3%B3n/evidencias-j
 | [Paquete de diseño ecologistica-ui](ecologistica-ui/LEEME.md) | Sistema de diseño, guía visual y pantallas de referencia. |
 
 ### Fase 05 — Cierre
+
+[Índice y control de versiones de cierre](docs/04%20Cierre/README.md) · [Evidencias por competencia y recorrido de sustentación](docs/04%20Cierre/evidencias/README.md) · [Acta de entrega y cierre H-05](docs/04%20Cierre/evidencias/acta-entrega-h05.md).
 
 | Documento | Descripción |
 |-----------|-------------|

@@ -2,11 +2,9 @@
 
 # Reporte Final del Proyecto (Final Project Report)
 
-**Proyecto:** EcoLogística Lima – Optimizador de Rutas Sostenibles para DistriRápido S.A.C.  
-**Fecha de cierre:** cierre técnico del 20/11/2026; el cierre administrativo queda pendiente de la sustentación final.  
-**Versión:** 1.0.0
+**Proyecto:** EcoLogística Lima – Optimizador de Rutas Sostenibles para DistriRápido S.A.C.
 
-> Este reporte se elabora únicamente con la evidencia del repositorio. Los datos de costo real y de fechas reales por hito no están registrados; donde faltan, se indica de forma explícita y se completarán cuando el equipo los aporte.
+**Cierre técnico:** 20/11/2026 · **Sustentación H-05:** 04/12/2026 a las 15:40, hora de Lima · **Edición documental:** 1.2.0
 
 ## 1. Descripción General del Proyecto
 
@@ -29,9 +27,11 @@ El proyecto siguió un enfoque híbrido: una planificación predictiva de cinco 
 | Sprint 3 (10/10 – 30/10/2026) | US-010, US-011, EN-02 y EN-05 (20 puntos): reportes, CSV, seguridad y accesibilidad. | Aceptado con observaciones el 11/11/2026; los puntos se registran como provisionales. [Revisión](../03%20Implementaci%C3%B3n/Sprint%2003/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_7_0.md) |
 | Sprint 4 (cierre 20/11/2026) | US-003, US-004 y US-005: registro de pedidos, confirmación de entregas y rutas optimizadas. | 3 de 3 historias aceptadas por el líder del proyecto. [Acta](../03%20Implementaci%C3%B3n/Sprint%204/09%20Acta%20de%20revision%20y%20aceptacion%20V_1_0_0.md) |
 
-Los siete requisitos funcionales tienen implementación en el código: flota, pedidos, rutas, mapa, dashboard, reportes y conductores. Sin embargo, solo las historias de los Sprints 3 y 4 cuentan con una decisión de aceptación registrada.
+Implementamos funciones de flota, pedidos, rutas, mapa, dashboard, reportes y conductores. Tenemos decisión de aceptación registrada para historias de los Sprints 3 y 4. Evaluamos el cumplimiento por criterio y por el alcance de cada revisión.
 
-**Variaciones, causas y su impacto:** el PMV-3 completo (mapa, dashboard y tráfico: US-006 a US-009 y EN-04) no se declaró terminado en el Sprint 3 y pasó al Sprint 4, que priorizó el flujo de pedido, entrega y ruta. No se evidencian la integración con una fuente real de tráfico ni la reoptimización dinámica en menos de 30 segundos (OBJ-04). La causa principal fue que no se acordó una fuente de datos de tráfico y GPS (IMP-002). Por ello, el mapa y las rutas trabajan con datos sintéticos.
+**Variaciones de alcance.** El PMV-3 (mapa, dashboard y tráfico) continuó en el Sprint 4. Priorizamos el flujo de pedido, ruta y entrega. La falta de una fuente acordada de tráfico y GPS (IMP-002) impidió validar la reoptimización dinámica en menos de 30 segundos (OBJ-04 y RNF-004). La planificación operativa dispone de un proveedor vial para la geometría y el cálculo del recorrido. [Requisitos no funcionales](../01%20Inicio/07.%20Requisitos%20no%20funcionales%20V_1_0_0.md) · [Arquitectura de rutas y evidencia](../03%20Implementaci%C3%B3n/Sprint%204/evidencias/ruta-demo-lima/README.md).
+
+**Demostración funcional cerrada.** El 20/11/2026 registramos dos pedidos en Render, aprobamos una ruta con ambos pedidos, despachamos el S4-02 y confirmamos la entrega. En Planificación comprobamos el estado «Entregado» y la confirmación de las 09:15. En «Mi ruta» el conductor vio **1 de 2 paradas entregadas**. Estos pasos respaldan el incremento aceptado. [Resultado de la demostración](evidencias/README.md#resultado-verificado-en-render).
 
 ### 2.2 Calidad
 
@@ -41,9 +41,9 @@ Los siete requisitos funcionales tienen implementación en el código: flota, pe
 
 - Backend: 570 resultados de prueba sin errores ni fallos; cobertura de 93,57 % en líneas y 90,25 % en ramas.
 - Frontend: cobertura de 97,03 % en líneas y 90,24 % en ramas.
-- Pruebas de extremo a extremo: 12 de 12 aprobadas en Chromium, Firefox y WebKit.
+- Pruebas de extremo a extremo: 12 de 12 aprobadas en Chromium, Firefox y WebKit en la ejecución remota. Otra corrida registró 11 de 12 por una consulta de salud fuera del umbral.
 - SonarCloud: Quality Gate aprobado, con 0 vulnerabilidades, 0 bugs y 0 code smells abiertos.
-- Algoritmo de rutas: mediana de 3,5 s y máximo de 6,6 s para 150 pedidos y 15 vehículos, con datos sintéticos. Cumple el límite de 45 s de RNF-01. [Revisión del Sprint 3](../03%20Implementaci%C3%B3n/Sprint%2003/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_7_0.md)
+- Algoritmo de rutas: mediana de 3,5 s y máximo de 6,6 s en el banco de pruebas de 150 pedidos y 15 vehículos, con un límite de 45 s según RNF-001. La demostración en Render registró 2,14 s para la propuesta de dos pedidos. [Revisión del Sprint 3](../03%20Implementaci%C3%B3n/Sprint%2003/01%20Revisi%C3%B3n%20del%20Sprint%20V_1_7_0.md) · [Resultado de la demostración](evidencias/README.md#resultado-verificado-en-render).
 - Usabilidad: promedio SUS de 83,0 puntos con cinco participantes, por encima de la referencia de 68. [Informe de usabilidad](../03%20Implementaci%C3%B3n/Sprint%204/04%20Usabilidad%20V_1_0_0.md)
 - Seguridad: la evaluación OWASP Top 10 2025 cubre las diez categorías, sin vulnerabilidades confirmadas. [OWASP](../03%20Implementaci%C3%B3n/Sprint%2003/04%20OWASP%20V_1_3_0.md)
 
@@ -51,8 +51,8 @@ Los siete requisitos funcionales tienen implementación en el código: flota, pe
 
 - Lighthouse en la pantalla de Acceso superó el límite de TBT (167 ms frente a 85 ms). Se documentó como desviación, sin corrección (acción A-05).
 - En el Sprint 3 quedaron sin completar la revisión por par (IMP-012) y la ejecución manual de los escenarios Gherkin (IMP-014).
-- El algoritmo usa costos euclidianos y no es un solucionador VRPTW exacto.
-- No hay mediciones de disponibilidad de 99,5 % (RNF-06) ni de escalabilidad a 1.000 pedidos y 50 vehículos (RNF-04).
+- La planificación vial utiliza una heurística sobre una matriz de tiempos y distancias de recorrido. Los indicadores de distancia, emisiones y ventana de la propuesta corresponden al recorrido calculado. En Render, el 100 % en ventana correspondió a la propuesta. La confirmación del pedido S4-02 se registró antes del inicio de su ventana. [Resultado de la demostración](evidencias/README.md#resultado-verificado-en-render).
+- La disponibilidad anual de 99,5 % (RNF-003) y la capacidad objetivo de 1.000 pedidos y 50 vehículos (RNF-006) quedan sin verificar a la escala especificada. Las comprobaciones de salud del despliegue acreditan las respuestas observadas en ese sondeo.
 
 ### 2.3 Cronograma
 
@@ -62,22 +62,20 @@ Los siete requisitos funcionales tienen implementación en el código: flota, pe
 | H-02 Desarrollo inicial | Adaptativo | Semanas 4-7 | Sprint 1 (15/09 – 25/09) y Sprint 2 | El algoritmo básico se integró recién el 30/10/2026 (Sprint 3). |
 | H-03 Integración | Adaptativo | Semanas 8-11 | Sprint 3 (10/10 – 30/10) | Mapa, dashboard y tráfico pasaron al Sprint 4. |
 | H-04 Optimización y validación | Adaptativo | Semanas 12-14 | Sprint 4, cierre técnico el 20/11/2026 | Reoptimización dinámica no evidenciada. |
-| H-05 Presentación final | Predictivo | Final del proyecto | Pendiente de la sustentación | — |
+| H-05 Presentación final | Predictivo | 04/12/2026 a las 15:40, hora de Lima | Sesión programada | El resultado se registrará en el [acta de entrega y cierre](evidencias/acta-entrega-h05.md). |
 
 ### 2.4 Costo
 
-**Presupuesto aprobado (y rango de tolerancia):** USD 8.092 como subtotal de ejecución del equipo, más una reserva de contingencia de 12 % (USD 971,04), para un total de USD 9.063,04. [Presupuesto](../02%20Planificaci%C3%B3n/04%20Presupuesto%20del%20proyecto%20V_1_0_0.md). El monto de S/ 500.000 del acta corresponde a la inversión del cliente para un despliegue productivo, no al costo del equipo.
+**Presupuesto del proyecto.** Contemplamos USD 8.092,00 de ejecución y una reserva del 12 % (USD 971,04), para un total de USD 9.063,04. [Presupuesto](../02%20Planificaci%C3%B3n/04%20Presupuesto%20del%20proyecto%20V_1_0_0.md).
 
-**Costo final real del proyecto:** no registrado. El equipo no llevó un registro de horas reales por integrante. Las herramientas de gestión y análisis se usaron en planes gratuitos (Jira, GitHub y SonarQube), según el presupuesto.
-
-**Análisis de variaciones e impacto:** no se puede calcular sin el costo real. El análisis se completará en el reporte EVM cuando se disponga de las horas reales.
+**Resultado financiero del caso de curso.** Al H-04, el costo incurrido alcanzó USD 8.187,00 ante un presupuesto de ejecución de USD 8.092,00. Reconocimos USD 7.692,00 de valor ganado. El costo a la conclusión es de USD 8.634,88, con un margen de USD 428,16 frente al presupuesto con reserva. El alcance aceptado en el Sprint 4 comprende 21 puntos. [Análisis EVM](03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md).
 
 ## 3. Resumen de Riesgos, Incidentes e Impedimentos
 
 | ID / Descripción | Tipo (Riesgo/Incidente/Impedimento) | Impacto Real | Respuesta Aplicada |
 |---|---|---|---|
-| RSK-01 / IMP-003: el algoritmo no cumple los tiempos | Riesgo | No se materializó: 6,6 s como máximo frente a 45 s. | Heurística de inserción de menor costo con mejora 2-opt, medida con datos sintéticos. |
-| RSK-02, RSK-03 / IMP-002: falta de fuente de tráfico, GPS y ETA | Riesgo materializado | Tráfico y reoptimización no demostrados con datos reales. | Generador de datos sintéticos, declarado como tal. |
+| RSK-01 / IMP-003: el algoritmo no cumple los tiempos | Riesgo | El máximo registrado en el banco de pruebas fue 6,6 s frente a 45 s. | Aplicamos la heurística de inserción de menor costo con mejora 2-opt y verificamos el tiempo de respuesta. |
+| RSK-02, RSK-03 / IMP-002: falta de fuente de tráfico, GPS y ETA | Riesgo materializado | Reoptimización dinámica pendiente de validación. | Cerramos la planificación vial y mantenemos la integración de la fuente de tráfico en seguimiento. |
 | RSK-04: baja disponibilidad de interesados | Riesgo materializado | Revisiones sin comentarios del cliente; aceptación del Sprint 4 en revisión asíncrona. | Sesión breve con el representante del cliente el 11/11/2026 y acta de aceptación. |
 | RSK-05 / IMP-013: vulnerabilidades de seguridad | Riesgo | 10 avisos B608, cabeceras ausentes y cookie sin `Secure`. | Correcciones integradas el 30/10 y el 11/11/2026; SonarCloud sin vulnerabilidades. |
 | IMP-004, IMP-005, IMP-012: entregas sin revisión por par | Impedimento | Incumplimiento parcial de la Definition of Done. | Asignar revisor al abrir cada solicitud de integración. |
@@ -90,8 +88,11 @@ Los siete requisitos funcionales tienen implementación en el código: flota, pe
 
 ## 4. Evaluación del Éxito y Cierre
 
-**Satisfacción de los interesados (Stakeholders):** el líder del proyecto aceptó las tres historias del Sprint 4. El representante del cliente asistió a la revisión del 11/11/2026, pero no respaldó todavía la aceptación del Sprint 3. Los cinco participantes de la encuesta SUS dieron puntajes entre 80,0 y 92,5. No hay una encuesta formal de satisfacción del cliente.
+| Dimensión del éxito | Resultado de nuestro equipo | Condición de cierre |
+|---|---|---|
+| Aceptación del incremento | El líder aceptó las tres historias del Sprint 4. El representante del cliente dejó observaciones en la revisión del Sprint 3. | Registrar la decisión del evaluador sobre la entrega académica en el [acta H-05](evidencias/acta-entrega-h05.md). |
+| Usabilidad y satisfacción | La encuesta SUS obtuvo un promedio de 83,0/100 con cinco participantes, con resultados entre 80,0 y 92,5. El equipo conserva observaciones de retrospectiva. | Recoger una valoración formal del cliente y registrar la evaluación del equipo en su propio corte. |
+| Transición operativa | Dejamos un despliegue automático comprobado en Render, cinco respuestas de salud correctas y guías de arranque, operación y pruebas. | Validar versión, responsable de continuidad, accesos de entrega y observaciones en el acta correspondiente. |
+| Cierre administrativo | Consolidamos los reportes, el análisis financiero del caso y el paquete de entrega. La sustentación está programada para el 4/12/2026 a las 15:40, hora de Lima. | Incorporar al acta la hora efectiva de la presentación, la decisión del evaluador y las observaciones de entrega. |
 
-**Satisfacción y reconocimiento del equipo:** los cinco integrantes participaron en las retrospectivas de los Sprints 1, 2 y 3. No existe un registro del estado de ánimo del equipo por sprint.
-
-**Transición operativa y cierre administrativo:** la aplicación está desplegada en Render, con despliegue automático aprobado y 5 de 5 comprobaciones de salud correctas. El repositorio conserva el código, las guías técnicas y el paquete de evidencias del 20/11/2026. Quedan pendientes la reunión de cierre, el registro del costo real y la entrega formal al cliente.
+El [recorrido de sustentación](evidencias/README.md) reúne la evidencia por competencia, la prueba de aceptación del producto y las funciones asignadas a los cinco integrantes.

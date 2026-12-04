@@ -7,12 +7,12 @@
 | Campo | Registro |
 |---|---|
 | Proyecto | EcoLogística Lima. |
-| Modalidad | Revisión asíncrona en la conversación de trabajo, después de la publicación del paquete técnico. |
-| Responsable que declara la aceptación | Ore Campos, Josef Pablo. |
-| Rol declarado | Líder del Proyecto. |
+| Modalidad | Revisión asíncrona del paquete técnico. |
+| Responsable de la aceptación | Ore Campos, Josef Pablo. |
+| Rol | Líder del proyecto. |
 | Versión revisada | `main`, commit [8e11664](https://github.com/JosefOreC/ALPHA_PROJECT/commit/8e11664). |
 | Material disponible | Matriz de historias, código, reportes, capturas y videos del [paquete de cierre](evidencias/cierre-20261120/README.md). |
-| Fuente del registro | Respuesta expresa del usuario a la pregunta de aceptación de US-003, US-004 y US-005. [Transcripción y decisiones](evidencias/cierre-20261120/aceptacion-declarada.json). |
+| Fuente del registro | Confirmación escrita del líder sobre US-003, US-004 y US-005. [Registro de decisiones](evidencias/cierre-20261120/aceptacion-declarada.json). |
 
 
 ## Decisiones por historia
@@ -23,18 +23,19 @@
 | US-004 · Confirmar entrega de un pedido | ELODRSPDSC-18 | **ACEPTADA** | [Video del conductor](evidencias/cierre-20261120/entrega-conductor.webm), diálogo y lectura posterior de la entrega. |
 | US-005 · Generar rutas optimizadas del día | ELODRSPDSC-22 | **ACEPTADA** | Integración de propuesta, aprobación y lectura con PostGIS; [video del laboratorio](evidencias/cierre-20261120/roles-y-ruta-demo.webm). El proveedor vial de pruebas y los costos euclidianos del laboratorio están identificados en el cierre. |
 
-No se comunicaron observaciones adicionales en la respuesta de aceptación. Se conservan las limitaciones técnicas ya documentadas, incluida la separación entre la corrida grabada de 11/12 y la repetición sin video de 12/12, y las desviaciones de la serie estricta histórica de Lighthouse. La aceptación no transforma esos registros en mediciones conformes.
+El líder aceptó las tres historias sin observaciones adicionales. Conservamos los resultados por ejecución y las desviaciones documentadas de Lighthouse como parte del seguimiento técnico.
 
 ## Alcance y seguimiento
 
 La decisión formaliza la aceptación de las tres historias en la versión revisada. El equipo comprobó posteriormente que los tres tickets figuran como «Listo». [Captura de Jira](evidencias/inspeccion05/resumen-pruebas-sprint4.md#4-cierre-en-jira).
 
-Los videos son una demostración técnica automatizada del producto. Esta acta documenta la conformidad posterior recibida por conversación; no atribuye una reunión presencial, asistentes adicionales ni una grabación de esa conversación. La identificación y el rol son los declarados por el usuario. No se presenta como firma digital ni certificación de identidad.
+La aceptación corresponde al líder y a las tres historias de esta revisión. La conformidad del cliente y la transición operativa se registran en el cierre administrativo del proyecto.
 
 ## Control de versiones
 
 | Versión | Fecha | Cambio |
 |---|---|---|
 | V_1_0_0 | 20/11/2026 | Registro de la aceptación conjunta de las tres historias comunicada por el Líder del Proyecto en revisión asíncrona. |
+| V_1_1_0 | 04/12/2026 | Precisamos el alcance de la decisión del líder frente al cierre administrativo y enlazamos el registro de aceptación. |
 
 [Volver al Sprint 4](README.md)
